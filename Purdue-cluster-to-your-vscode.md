@@ -19,7 +19,7 @@ On the top of the vscode window, you will be asked to input some info related to
 - ssh [your Purdue Career ID]@[Cluster Name].rcac.purdue.edu
   ssh yang2309@negishi.rcac.purdue.edu
 - select the default ssh configuration file from the given list (usually the first one)
-DONE.
+- let's access to the cluster. the password is pin comma push code you set [XXXX,push].
 
 ### 1.3 Extra steps to make your life easier
 - you can use ssh-public key to make your access easy and fast. Thanks to Purdue IT, they are providing how to pair your device and cluster easy. check the link below:
