@@ -14,6 +14,7 @@ From the extentions search bar, search SSH and download [Remote - SSH] extention
 <img width="1204" height="804" alt="image" src="https://github.com/user-attachments/assets/62300020-0034-46e3-83e6-a4be6cfd0c7f" />
 once the download is done, you will see the [Remote Explorer] on the left vertical pane.
 click in and you will see extended left pane. hover your mouse to the 'SSH' bar under [REMOTES (TUNNELS/SSH)]. Do you see '+' button on the rightside of the 'SSH'? Yes, click it!
+<img width="1208" height="808" alt="image" src="https://github.com/user-attachments/assets/34bde4e7-9e41-4afe-a5ae-b445470e2b7f" />
 On the top of the vscode window, you will be asked to input some info related to your SSH connection. Input info after reading vscode's direction carefully. Examples are below:
 - ssh [your Purdue Career ID]@[Cluster Name].rcac.purdue.edu
   ssh yang2309@negishi.rcac.purdue.edu
